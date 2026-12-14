@@ -1,0 +1,17 @@
+{
+  "changes": {
+    "models/GDN.py": {
+      "upstream_sha256": "eedcdc73d48e9f34c384b1a7ad875e37580f3177e023d59608a14bc56c60eb66",
+      "patched_sha256": "00ddf12d17eda87e5be24f3b2f577d5d6b6f2ad436746180d42d5802915aa290"
+    },
+    "models/graph_layer.py": {
+      "upstream_sha256": "0963e4091f9625e867dd90e7b402a277085f5c659a7d70c28880f3ae229b7f79",
+      "patched_sha256": "902ceeb565e349323374012a9705f6ff50085957638a4cf2abaf0b40494c032e"
+    }
+  },
+  "notes": [
+    "Remove unused util.time import",
+    "PyG modern node_dim=0 and explicit num_nodes keyword; no architecture changes"
+  ],
+  "upstream": "https://github.com/d-ailin/GDN"
+}

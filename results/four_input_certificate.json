@@ -1,0 +1,425 @@
+{
+  "dimension": 5,
+  "target_coordinate": 4,
+  "width": 0.65,
+  "operator": "-4*t0**3*t1**2*t2**2*t3**2*t4**4 + 2*sqrt(2)*t0**3*t1**2*t2**2*t3*t4**5 + 2*sqrt(2)*t0**3*t1**2*t2*t3**2*t4**5 - 2*t0**3*t1**2*t2*t3*t4**6 + 2*sqrt(2)*t0**3*t1*t2**2*t3**2*t4**5 - 2*t0**3*t1*t2**2*t3*t4**6 - 2*t0**3*t1*t2*t3**2*t4**6 + sqrt(2)*t0**3*t1*t2*t3*t4**7 + 4*t0**2*t1**3*t2**2*t3**2*t4**4 - 2*sqrt(2)*t0**2*t1**3*t2**2*t3*t4**5 - 2*sqrt(2)*t0**2*t1**3*t2*t3**2*t4**5 + 2*t0**2*t1**3*t2*t3*t4**6 - 2*t0**2*t1*t2**2*t3**2*t4**6 + sqrt(2)*t0**2*t1*t2**2*t3*t4**7 + sqrt(2)*t0**2*t1*t2*t3**2*t4**7 - t0**2*t1*t2*t3*t4**8 - 2*sqrt(2)*t0*t1**3*t2**2*t3**2*t4**5 + 2*t0*t1**3*t2**2*t3*t4**6 + 2*t0*t1**3*t2*t3**2*t4**6 - sqrt(2)*t0*t1**3*t2*t3*t4**7 + 2*t0*t1**2*t2**2*t3**2*t4**6 - sqrt(2)*t0*t1**2*t2**2*t3*t4**7 - sqrt(2)*t0*t1**2*t2*t3**2*t4**7 + t0*t1**2*t2*t3*t4**8",
+  "total_order": 13,
+  "terms": [
+    {
+      "coefficient": "-4",
+      "orders": [
+        3,
+        2,
+        2,
+        2,
+        4
+      ]
+    },
+    {
+      "coefficient": "2*sqrt(2)",
+      "orders": [
+        3,
+        2,
+        2,
+        1,
+        5
+      ]
+    },
+    {
+      "coefficient": "2*sqrt(2)",
+      "orders": [
+        3,
+        2,
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "coefficient": "-2",
+      "orders": [
+        3,
+        2,
+        1,
+        1,
+        6
+      ]
+    },
+    {
+      "coefficient": "2*sqrt(2)",
+      "orders": [
+        3,
+        1,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "coefficient": "-2",
+      "orders": [
+        3,
+        1,
+        2,
+        1,
+        6
+      ]
+    },
+    {
+      "coefficient": "-2",
+      "orders": [
+        3,
+        1,
+        1,
+        2,
+        6
+      ]
+    },
+    {
+      "coefficient": "sqrt(2)",
+      "orders": [
+        3,
+        1,
+        1,
+        1,
+        7
+      ]
+    },
+    {
+      "coefficient": "4",
+      "orders": [
+        2,
+        3,
+        2,
+        2,
+        4
+      ]
+    },
+    {
+      "coefficient": "-2*sqrt(2)",
+      "orders": [
+        2,
+        3,
+        2,
+        1,
+        5
+      ]
+    },
+    {
+      "coefficient": "-2*sqrt(2)",
+      "orders": [
+        2,
+        3,
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "coefficient": "2",
+      "orders": [
+        2,
+        3,
+        1,
+        1,
+        6
+      ]
+    },
+    {
+      "coefficient": "-2",
+      "orders": [
+        2,
+        1,
+        2,
+        2,
+        6
+      ]
+    },
+    {
+      "coefficient": "sqrt(2)",
+      "orders": [
+        2,
+        1,
+        2,
+        1,
+        7
+      ]
+    },
+    {
+      "coefficient": "sqrt(2)",
+      "orders": [
+        2,
+        1,
+        1,
+        2,
+        7
+      ]
+    },
+    {
+      "coefficient": "-1",
+      "orders": [
+        2,
+        1,
+        1,
+        1,
+        8
+      ]
+    },
+    {
+      "coefficient": "-2*sqrt(2)",
+      "orders": [
+        1,
+        3,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "coefficient": "2",
+      "orders": [
+        1,
+        3,
+        2,
+        1,
+        6
+      ]
+    },
+    {
+      "coefficient": "2",
+      "orders": [
+        1,
+        3,
+        1,
+        2,
+        6
+      ]
+    },
+    {
+      "coefficient": "-sqrt(2)",
+      "orders": [
+        1,
+        3,
+        1,
+        1,
+        7
+      ]
+    },
+    {
+      "coefficient": "2",
+      "orders": [
+        1,
+        2,
+        2,
+        2,
+        6
+      ]
+    },
+    {
+      "coefficient": "-sqrt(2)",
+      "orders": [
+        1,
+        2,
+        2,
+        1,
+        7
+      ]
+    },
+    {
+      "coefficient": "-sqrt(2)",
+      "orders": [
+        1,
+        2,
+        1,
+        2,
+        7
+      ]
+    },
+    {
+      "coefficient": "1",
+      "orders": [
+        1,
+        2,
+        1,
+        1,
+        8
+      ]
+    }
+  ],
+  "projection_certificates": [
+    {
+      "name": "raw_sensor_all_except_0",
+      "restricted_fourier_polynomial": "0",
+      "exact": true
+    },
+    {
+      "name": "raw_sensor_all_except_1",
+      "restricted_fourier_polynomial": "0",
+      "exact": true
+    },
+    {
+      "name": "raw_sensor_all_except_2",
+      "restricted_fourier_polynomial": "0",
+      "exact": true
+    },
+    {
+      "name": "raw_sensor_all_except_3",
+      "restricted_fourier_polynomial": "0",
+      "exact": true
+    },
+    {
+      "name": "raw_sensor_all_except_4",
+      "restricted_fourier_polynomial": "0",
+      "exact": true
+    },
+    {
+      "name": "issued_forecast_innovation",
+      "restricted_fourier_polynomial": "0",
+      "exact": true
+    },
+    {
+      "name": "latent_all_except_parent_0",
+      "restricted_fourier_polynomial": "0",
+      "exact": true
+    },
+    {
+      "name": "latent_all_except_parent_1",
+      "restricted_fourier_polynomial": "0",
+      "exact": true
+    },
+    {
+      "name": "latent_all_except_parent_2",
+      "restricted_fourier_polynomial": "0",
+      "exact": true
+    },
+    {
+      "name": "latent_all_except_parent_3",
+      "restricted_fourier_polynomial": "0",
+      "exact": true
+    }
+  ],
+  "added_tangent_factors": [
+    {
+      "projection": "raw_sensor_all_except_0",
+      "direction": [
+        "-sqrt(2)",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "factor": "-sqrt(2)*t0 + t4"
+    },
+    {
+      "projection": "raw_sensor_all_except_1",
+      "direction": [
+        "0",
+        "-sqrt(2)",
+        "0",
+        "0",
+        "1"
+      ],
+      "factor": "-sqrt(2)*t1 + t4"
+    },
+    {
+      "projection": "raw_sensor_all_except_2",
+      "direction": [
+        "0",
+        "0",
+        "-sqrt(2)",
+        "0",
+        "1"
+      ],
+      "factor": "-sqrt(2)*t2 + t4"
+    },
+    {
+      "projection": "raw_sensor_all_except_3",
+      "direction": [
+        "0",
+        "0",
+        "0",
+        "-sqrt(2)",
+        "1"
+      ],
+      "factor": "-sqrt(2)*t3 + t4"
+    },
+    {
+      "projection": "issued_forecast_innovation",
+      "direction": [
+        "-1",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "factor": "-t0 + t1"
+    },
+    {
+      "projection": "latent_all_except_parent_0",
+      "direction": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "factor": "t0"
+    },
+    {
+      "projection": "latent_all_except_parent_1",
+      "direction": [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "factor": "t1"
+    },
+    {
+      "projection": "latent_all_except_parent_2",
+      "direction": [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "factor": "t2"
+    },
+    {
+      "projection": "latent_all_except_parent_3",
+      "direction": [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      "factor": "t3"
+    }
+  ],
+  "normalizer_triangle_bound": 1700109.0740986778,
+  "one_dimensional_bounds": [
+    1.5384615384630769,
+    1.8890787010811512,
+    3.641329085119709,
+    8.807586568969326,
+    25.855591136944675,
+    83.60570270309458,
+    305.983327064434,
+    1190.0150597930551,
+    5069.546247221392
+  ],
+  "scope": "Standard Gaussian latent coordinates. Exact identities for supplied maps. For published parameter values, certificates.py checks numerical envelopes against independent interval upper bounds.",
+  "parameters": {
+    "eta": 0.95,
+    "width": 0.65,
+    "lengths": [
+      512,
+      2048,
+      8192
+    ],
+    "windows_per_law": 131072
+  }
+}

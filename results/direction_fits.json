@@ -1,0 +1,1922 @@
+[
+  {
+    "weights": [
+      1.3660254037844388,
+      0.36602540378443865
+    ],
+    "angle": 15,
+    "normal_fit_weights": [
+      1.3727874429407305,
+      0.3708494137515453
+    ],
+    "normal_fit_intercept": 0.004707839680657907,
+    "normal_target_MSE": 1.0068177339155349,
+    "compiler": {
+      "dimension": 3,
+      "target_coordinate": 2,
+      "width": 0.65,
+      "operator": "-6250000000000000000000000000000*t0**3*t1**2*t2**4/11662658773652744158831356443409 + 2287658773652741562500000000000*t0**3*t1*t2**5/11662658773652744158831356443409 + 50000000000000000000000000000000*t0**2*t1**3*t2**4/25000000000000003025460323163981 - 7320508075688773*t0**2*t1*t2**6/27320508075688776 - 20000000000000000*t0*t1**3*t2**5/7320508075688773 + t0*t1**2*t2**6",
+      "total_order": 9,
+      "terms": [
+        {
+          "coefficient": "-6250000000000000000000000000000/11662658773652744158831356443409",
+          "orders": [
+            3,
+            2,
+            4
+          ]
+        },
+        {
+          "coefficient": "2287658773652741562500000000000/11662658773652744158831356443409",
+          "orders": [
+            3,
+            1,
+            5
+          ]
+        },
+        {
+          "coefficient": "50000000000000000000000000000000/25000000000000003025460323163981",
+          "orders": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "coefficient": "-7320508075688773/27320508075688776",
+          "orders": [
+            2,
+            1,
+            6
+          ]
+        },
+        {
+          "coefficient": "-20000000000000000/7320508075688773",
+          "orders": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "coefficient": "1",
+          "orders": [
+            1,
+            2,
+            6
+          ]
+        }
+      ],
+      "projection_certificates": [
+        {
+          "name": "raw_parent_pair",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "raw_parent1_target",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "raw_parent2_target",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "forecast_mean_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "parent1_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "parent2_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        }
+      ],
+      "added_tangent_factors": [
+        {
+          "projection": "raw_parent1_target",
+          "direction": [
+            "0",
+            "-20000000000000000/7320508075688773",
+            "1"
+          ],
+          "factor": "-20000000000000000*t1/7320508075688773 + t2"
+        },
+        {
+          "projection": "raw_parent2_target",
+          "direction": [
+            "-2500000000000000/3415063509461097",
+            "0",
+            "1"
+          ],
+          "factor": "-2500000000000000*t0/3415063509461097 + t2"
+        },
+        {
+          "projection": "forecast_mean_innovation",
+          "direction": [
+            "-7320508075688773/27320508075688776",
+            "1",
+            "0"
+          ],
+          "factor": "-7320508075688773*t0/27320508075688776 + t1"
+        },
+        {
+          "projection": "parent1_innovation",
+          "direction": [
+            "0",
+            "1",
+            "0"
+          ],
+          "factor": "t1"
+        },
+        {
+          "projection": "parent2_innovation",
+          "direction": [
+            "1",
+            "0",
+            "0"
+          ],
+          "factor": "t0"
+        }
+      ],
+      "normalizer_triangle_bound": 8844.863997638025,
+      "one_dimensional_bounds": [
+        1.5384615384630769,
+        1.8890787010811512,
+        3.641329085119709,
+        8.807586568969326,
+        25.855591136944675,
+        83.60570270309458,
+        305.983327064434
+      ],
+      "scope": "Nominal latent coordinates iid standardGaussian; exact rational projection identities; floating numerical derivative-envelope bounds. Source prior explicitly acknowledged."
+    }
+  },
+  {
+    "weights": [
+      1.2247448713915892,
+      0.7071067811865475
+    ],
+    "angle": 30,
+    "normal_fit_weights": [
+      1.2256208198492788,
+      0.7000299690284734
+    ],
+    "normal_fit_intercept": -0.0016378704645021733,
+    "normal_target_MSE": 0.9972451173677594,
+    "compiler": {
+      "dimension": 3,
+      "target_coordinate": 2,
+      "width": 0.65,
+      "operator": "-6250000000000000000000000000000*t0**3*t1**2*t2**4/9375000000000002310195803134729 + 4419417382415921875000000000000*t0**3*t1*t2**5/9375000000000002310195803134729 + 1000000000000000000000000000000*t0**2*t1**3*t2**4/866025403784438723582287686287 - 7071067811865475*t0**2*t1*t2**6/12247448713915892 - 400000000000000*t0*t1**3*t2**5/282842712474619 + t0*t1**2*t2**6",
+      "total_order": 9,
+      "terms": [
+        {
+          "coefficient": "-6250000000000000000000000000000/9375000000000002310195803134729",
+          "orders": [
+            3,
+            2,
+            4
+          ]
+        },
+        {
+          "coefficient": "4419417382415921875000000000000/9375000000000002310195803134729",
+          "orders": [
+            3,
+            1,
+            5
+          ]
+        },
+        {
+          "coefficient": "1000000000000000000000000000000/866025403784438723582287686287",
+          "orders": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "coefficient": "-7071067811865475/12247448713915892",
+          "orders": [
+            2,
+            1,
+            6
+          ]
+        },
+        {
+          "coefficient": "-400000000000000/282842712474619",
+          "orders": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "coefficient": "1",
+          "orders": [
+            1,
+            2,
+            6
+          ]
+        }
+      ],
+      "projection_certificates": [
+        {
+          "name": "raw_parent_pair",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "raw_parent1_target",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "raw_parent2_target",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "forecast_mean_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "parent1_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "parent2_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        }
+      ],
+      "added_tangent_factors": [
+        {
+          "projection": "raw_parent1_target",
+          "direction": [
+            "0",
+            "-400000000000000/282842712474619",
+            "1"
+          ],
+          "factor": "-400000000000000*t1/282842712474619 + t2"
+        },
+        {
+          "projection": "raw_parent2_target",
+          "direction": [
+            "-2500000000000000/3061862178478973",
+            "0",
+            "1"
+          ],
+          "factor": "-2500000000000000*t0/3061862178478973 + t2"
+        },
+        {
+          "projection": "forecast_mean_innovation",
+          "direction": [
+            "-7071067811865475/12247448713915892",
+            "1",
+            "0"
+          ],
+          "factor": "-7071067811865475*t0/12247448713915892 + t1"
+        },
+        {
+          "projection": "parent1_innovation",
+          "direction": [
+            "0",
+            "1",
+            "0"
+          ],
+          "factor": "t1"
+        },
+        {
+          "projection": "parent2_innovation",
+          "direction": [
+            "1",
+            "0",
+            "0"
+          ],
+          "factor": "t0"
+        }
+      ],
+      "normalizer_triangle_bound": 7453.292571761105,
+      "one_dimensional_bounds": [
+        1.5384615384630769,
+        1.8890787010811512,
+        3.641329085119709,
+        8.807586568969326,
+        25.855591136944675,
+        83.60570270309458,
+        305.983327064434
+      ],
+      "scope": "Nominal latent coordinates iid standardGaussian; exact rational projection identities; floating numerical derivative-envelope bounds. Source prior explicitly acknowledged."
+    }
+  },
+  {
+    "weights": [
+      1.0000000000000002,
+      1.0
+    ],
+    "angle": 45,
+    "normal_fit_weights": [
+      0.9981403052227306,
+      1.0038816863547493
+    ],
+    "normal_fit_intercept": -0.0053169711635149535,
+    "normal_target_MSE": 1.0022704984931978,
+    "compiler": {
+      "dimension": 3,
+      "target_coordinate": 2,
+      "width": 0.65,
+      "operator": "-25000000000000000000000000000000*t0**3*t1**2*t2**4/25000000000000010000000000000001 + 25000000000000000000000000000000*t0**3*t1*t2**5/25000000000000010000000000000001 + 5000000000000000*t0**2*t1**3*t2**4/5000000000000001 - 5000000000000000*t0**2*t1*t2**6/5000000000000001 - t0*t1**3*t2**5 + t0*t1**2*t2**6",
+      "total_order": 9,
+      "terms": [
+        {
+          "coefficient": "-25000000000000000000000000000000/25000000000000010000000000000001",
+          "orders": [
+            3,
+            2,
+            4
+          ]
+        },
+        {
+          "coefficient": "25000000000000000000000000000000/25000000000000010000000000000001",
+          "orders": [
+            3,
+            1,
+            5
+          ]
+        },
+        {
+          "coefficient": "5000000000000000/5000000000000001",
+          "orders": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "coefficient": "-5000000000000000/5000000000000001",
+          "orders": [
+            2,
+            1,
+            6
+          ]
+        },
+        {
+          "coefficient": "-1",
+          "orders": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "coefficient": "1",
+          "orders": [
+            1,
+            2,
+            6
+          ]
+        }
+      ],
+      "projection_certificates": [
+        {
+          "name": "raw_parent_pair",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "raw_parent1_target",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "raw_parent2_target",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "forecast_mean_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "parent1_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "parent2_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        }
+      ],
+      "added_tangent_factors": [
+        {
+          "projection": "raw_parent1_target",
+          "direction": [
+            "0",
+            "-1",
+            "1"
+          ],
+          "factor": "-t1 + t2"
+        },
+        {
+          "projection": "raw_parent2_target",
+          "direction": [
+            "-5000000000000000/5000000000000001",
+            "0",
+            "1"
+          ],
+          "factor": "-5000000000000000*t0/5000000000000001 + t2"
+        },
+        {
+          "projection": "forecast_mean_innovation",
+          "direction": [
+            "-5000000000000000/5000000000000001",
+            "1",
+            "0"
+          ],
+          "factor": "-5000000000000000*t0/5000000000000001 + t1"
+        },
+        {
+          "projection": "parent1_innovation",
+          "direction": [
+            "0",
+            "1",
+            "0"
+          ],
+          "factor": "t1"
+        },
+        {
+          "projection": "parent2_innovation",
+          "direction": [
+            "1",
+            "0",
+            "0"
+          ],
+          "factor": "t0"
+        }
+      ],
+      "normalizer_triangle_bound": 8650.116824040659,
+      "one_dimensional_bounds": [
+        1.5384615384630769,
+        1.8890787010811512,
+        3.641329085119709,
+        8.807586568969326,
+        25.855591136944675,
+        83.60570270309458,
+        305.983327064434
+      ],
+      "scope": "Nominal latent coordinates iid standardGaussian; exact rational projection identities; floating numerical derivative-envelope bounds. Source prior explicitly acknowledged."
+    }
+  },
+  {
+    "weights": [
+      0.7071067811865477,
+      1.2247448713915892
+    ],
+    "angle": 60,
+    "normal_fit_weights": [
+      0.707200537974765,
+      1.2216420559657044
+    ],
+    "normal_fit_intercept": -0.014736728324402235,
+    "normal_target_MSE": 1.0010360160849086,
+    "compiler": {
+      "dimension": 3,
+      "target_coordinate": 2,
+      "width": 0.65,
+      "operator": "-100000000000000000000000000000000*t0**3*t1**2*t2**4/50000000000000024833470744437529 + 122474487139158920000000000000000*t0**3*t1*t2**5/50000000000000024833470744437529 + 25000000000000000000000000000000*t0**2*t1**3*t2**4/21650635094610974213281549115121 - 12247448713915892*t0**2*t1*t2**6/7071067811865477 - 2500000000000000*t0*t1**3*t2**5/3061862178478973 + t0*t1**2*t2**6",
+      "total_order": 9,
+      "terms": [
+        {
+          "coefficient": "-100000000000000000000000000000000/50000000000000024833470744437529",
+          "orders": [
+            3,
+            2,
+            4
+          ]
+        },
+        {
+          "coefficient": "122474487139158920000000000000000/50000000000000024833470744437529",
+          "orders": [
+            3,
+            1,
+            5
+          ]
+        },
+        {
+          "coefficient": "25000000000000000000000000000000/21650635094610974213281549115121",
+          "orders": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "coefficient": "-12247448713915892/7071067811865477",
+          "orders": [
+            2,
+            1,
+            6
+          ]
+        },
+        {
+          "coefficient": "-2500000000000000/3061862178478973",
+          "orders": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "coefficient": "1",
+          "orders": [
+            1,
+            2,
+            6
+          ]
+        }
+      ],
+      "projection_certificates": [
+        {
+          "name": "raw_parent_pair",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "raw_parent1_target",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "raw_parent2_target",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "forecast_mean_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "parent1_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "parent2_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        }
+      ],
+      "added_tangent_factors": [
+        {
+          "projection": "raw_parent1_target",
+          "direction": [
+            "0",
+            "-2500000000000000/3061862178478973",
+            "1"
+          ],
+          "factor": "-2500000000000000*t1/3061862178478973 + t2"
+        },
+        {
+          "projection": "raw_parent2_target",
+          "direction": [
+            "-10000000000000000/7071067811865477",
+            "0",
+            "1"
+          ],
+          "factor": "-10000000000000000*t0/7071067811865477 + t2"
+        },
+        {
+          "projection": "forecast_mean_innovation",
+          "direction": [
+            "-12247448713915892/7071067811865477",
+            "1",
+            "0"
+          ],
+          "factor": "-12247448713915892*t0/7071067811865477 + t1"
+        },
+        {
+          "projection": "parent1_innovation",
+          "direction": [
+            "0",
+            "1",
+            "0"
+          ],
+          "factor": "t1"
+        },
+        {
+          "projection": "parent2_innovation",
+          "direction": [
+            "1",
+            "0",
+            "0"
+          ],
+          "factor": "t0"
+        }
+      ],
+      "normalizer_triangle_bound": 12909.481417965933,
+      "one_dimensional_bounds": [
+        1.5384615384630769,
+        1.8890787010811512,
+        3.641329085119709,
+        8.807586568969326,
+        25.855591136944675,
+        83.60570270309458,
+        305.983327064434
+      ],
+      "scope": "Nominal latent coordinates iid standardGaussian; exact rational projection identities; floating numerical derivative-envelope bounds. Source prior explicitly acknowledged."
+    }
+  },
+  {
+    "weights": [
+      0.36602540378443865,
+      1.3660254037844388
+    ],
+    "angle": 75,
+    "normal_fit_weights": [
+      0.3767575988331837,
+      1.362584974552812
+    ],
+    "normal_fit_intercept": 0.003978631102472428,
+    "normal_target_MSE": 1.0079204282608167,
+    "compiler": {
+      "dimension": 3,
+      "target_coordinate": 2,
+      "width": 0.65,
+      "operator": "-400000000000000000000000000000000*t0**3*t1**2*t2**4/53589838486224542242158358245529 + 546410161513775520000000000000000*t0**3*t1*t2**5/53589838486224542242158358245529 + 50000000000000000000000000000000*t0**2*t1**3*t2**4/25000000000000003025460323163981 - 27320508075688776*t0**2*t1*t2**6/7320508075688773 - 2500000000000000*t0*t1**3*t2**5/3415063509461097 + t0*t1**2*t2**6",
+      "total_order": 9,
+      "terms": [
+        {
+          "coefficient": "-400000000000000000000000000000000/53589838486224542242158358245529",
+          "orders": [
+            3,
+            2,
+            4
+          ]
+        },
+        {
+          "coefficient": "546410161513775520000000000000000/53589838486224542242158358245529",
+          "orders": [
+            3,
+            1,
+            5
+          ]
+        },
+        {
+          "coefficient": "50000000000000000000000000000000/25000000000000003025460323163981",
+          "orders": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "coefficient": "-27320508075688776/7320508075688773",
+          "orders": [
+            2,
+            1,
+            6
+          ]
+        },
+        {
+          "coefficient": "-2500000000000000/3415063509461097",
+          "orders": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "coefficient": "1",
+          "orders": [
+            1,
+            2,
+            6
+          ]
+        }
+      ],
+      "projection_certificates": [
+        {
+          "name": "raw_parent_pair",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "raw_parent1_target",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "raw_parent2_target",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "forecast_mean_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "parent1_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "parent2_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        }
+      ],
+      "added_tangent_factors": [
+        {
+          "projection": "raw_parent1_target",
+          "direction": [
+            "0",
+            "-2500000000000000/3415063509461097",
+            "1"
+          ],
+          "factor": "-2500000000000000*t1/3415063509461097 + t2"
+        },
+        {
+          "projection": "raw_parent2_target",
+          "direction": [
+            "-20000000000000000/7320508075688773",
+            "0",
+            "1"
+          ],
+          "factor": "-20000000000000000*t0/7320508075688773 + t2"
+        },
+        {
+          "projection": "forecast_mean_innovation",
+          "direction": [
+            "-27320508075688776/7320508075688773",
+            "1",
+            "0"
+          ],
+          "factor": "-27320508075688776*t0/7320508075688773 + t1"
+        },
+        {
+          "projection": "parent1_innovation",
+          "direction": [
+            "0",
+            "1",
+            "0"
+          ],
+          "factor": "t1"
+        },
+        {
+          "projection": "parent2_innovation",
+          "direction": [
+            "1",
+            "0",
+            "0"
+          ],
+          "factor": "t0"
+        }
+      ],
+      "normalizer_triangle_bound": 33009.48182522188,
+      "one_dimensional_bounds": [
+        1.5384615384630769,
+        1.8890787010811512,
+        3.641329085119709,
+        8.807586568969326,
+        25.855591136944675,
+        83.60570270309458,
+        305.983327064434
+      ],
+      "scope": "Nominal latent coordinates iid standardGaussian; exact rational projection identities; floating numerical derivative-envelope bounds. Source prior explicitly acknowledged."
+    }
+  },
+  {
+    "weights": [
+      -0.3660254037844388,
+      1.3660254037844388
+    ],
+    "angle": 105,
+    "normal_fit_weights": [
+      -0.3698193593224082,
+      1.3752716425154086
+    ],
+    "normal_fit_intercept": -0.005473753831075325,
+    "normal_target_MSE": 0.9969808916555366,
+    "compiler": {
+      "dimension": 3,
+      "target_coordinate": 2,
+      "width": 0.65,
+      "operator": "-6250000000000000000000000000000*t0**3*t1**2*t2**4/837341226347259158831356443409 + 8537658773652742500000000000000*t0**3*t1*t2**5/837341226347259158831356443409 - 6250000000000000000000000000000*t0**2*t1**3*t2**4/3125000000000001658831356443409 + 3415063509461097*t0**2*t1*t2**6/915063509461097 - 2500000000000000*t0*t1**3*t2**5/3415063509461097 + t0*t1**2*t2**6",
+      "total_order": 9,
+      "terms": [
+        {
+          "coefficient": "-6250000000000000000000000000000/837341226347259158831356443409",
+          "orders": [
+            3,
+            2,
+            4
+          ]
+        },
+        {
+          "coefficient": "8537658773652742500000000000000/837341226347259158831356443409",
+          "orders": [
+            3,
+            1,
+            5
+          ]
+        },
+        {
+          "coefficient": "-6250000000000000000000000000000/3125000000000001658831356443409",
+          "orders": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "coefficient": "3415063509461097/915063509461097",
+          "orders": [
+            2,
+            1,
+            6
+          ]
+        },
+        {
+          "coefficient": "-2500000000000000/3415063509461097",
+          "orders": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "coefficient": "1",
+          "orders": [
+            1,
+            2,
+            6
+          ]
+        }
+      ],
+      "projection_certificates": [
+        {
+          "name": "raw_parent_pair",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "raw_parent1_target",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "raw_parent2_target",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "forecast_mean_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "parent1_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "parent2_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        }
+      ],
+      "added_tangent_factors": [
+        {
+          "projection": "raw_parent1_target",
+          "direction": [
+            "0",
+            "-2500000000000000/3415063509461097",
+            "1"
+          ],
+          "factor": "-2500000000000000*t1/3415063509461097 + t2"
+        },
+        {
+          "projection": "raw_parent2_target",
+          "direction": [
+            "2500000000000000/915063509461097",
+            "0",
+            "1"
+          ],
+          "factor": "2500000000000000*t0/915063509461097 + t2"
+        },
+        {
+          "projection": "forecast_mean_innovation",
+          "direction": [
+            "3415063509461097/915063509461097",
+            "1",
+            "0"
+          ],
+          "factor": "3415063509461097*t0/915063509461097 + t1"
+        },
+        {
+          "projection": "parent1_innovation",
+          "direction": [
+            "0",
+            "1",
+            "0"
+          ],
+          "factor": "t1"
+        },
+        {
+          "projection": "parent2_innovation",
+          "direction": [
+            "1",
+            "0",
+            "0"
+          ],
+          "factor": "t0"
+        }
+      ],
+      "normalizer_triangle_bound": 33009.48182522187,
+      "one_dimensional_bounds": [
+        1.5384615384630769,
+        1.8890787010811512,
+        3.641329085119709,
+        8.807586568969326,
+        25.855591136944675,
+        83.60570270309458,
+        305.983327064434
+      ],
+      "scope": "Nominal latent coordinates iid standardGaussian; exact rational projection identities; floating numerical derivative-envelope bounds. Source prior explicitly acknowledged."
+    }
+  },
+  {
+    "weights": [
+      -0.7071067811865472,
+      1.2247448713915892
+    ],
+    "angle": 120,
+    "normal_fit_weights": [
+      -0.7028822493746438,
+      1.2246051301485719
+    ],
+    "normal_fit_intercept": 0.005466344969202461,
+    "normal_target_MSE": 0.9987029355607139,
+    "compiler": {
+      "dimension": 3,
+      "target_coordinate": 2,
+      "width": 0.65,
+      "operator": "-6103515625000000000000000000*t0**3*t1**2*t2**4/3051757812499997199877479601 + 7475249459177180175781250000*t0**3*t1*t2**5/3051757812499997199877479601 - 195312500000000000000000000000*t0**2*t1**3*t2**4/169145586676648116437270755627 + 3061862178478973*t0**2*t1*t2**6/1767766952966368 - 2500000000000000*t0*t1**3*t2**5/3061862178478973 + t0*t1**2*t2**6",
+      "total_order": 9,
+      "terms": [
+        {
+          "coefficient": "-6103515625000000000000000000/3051757812499997199877479601",
+          "orders": [
+            3,
+            2,
+            4
+          ]
+        },
+        {
+          "coefficient": "7475249459177180175781250000/3051757812499997199877479601",
+          "orders": [
+            3,
+            1,
+            5
+          ]
+        },
+        {
+          "coefficient": "-195312500000000000000000000000/169145586676648116437270755627",
+          "orders": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "coefficient": "3061862178478973/1767766952966368",
+          "orders": [
+            2,
+            1,
+            6
+          ]
+        },
+        {
+          "coefficient": "-2500000000000000/3061862178478973",
+          "orders": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "coefficient": "1",
+          "orders": [
+            1,
+            2,
+            6
+          ]
+        }
+      ],
+      "projection_certificates": [
+        {
+          "name": "raw_parent_pair",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "raw_parent1_target",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "raw_parent2_target",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "forecast_mean_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "parent1_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "parent2_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        }
+      ],
+      "added_tangent_factors": [
+        {
+          "projection": "raw_parent1_target",
+          "direction": [
+            "0",
+            "-2500000000000000/3061862178478973",
+            "1"
+          ],
+          "factor": "-2500000000000000*t1/3061862178478973 + t2"
+        },
+        {
+          "projection": "raw_parent2_target",
+          "direction": [
+            "78125000000000/55242717280199",
+            "0",
+            "1"
+          ],
+          "factor": "78125000000000*t0/55242717280199 + t2"
+        },
+        {
+          "projection": "forecast_mean_innovation",
+          "direction": [
+            "3061862178478973/1767766952966368",
+            "1",
+            "0"
+          ],
+          "factor": "3061862178478973*t0/1767766952966368 + t1"
+        },
+        {
+          "projection": "parent1_innovation",
+          "direction": [
+            "0",
+            "1",
+            "0"
+          ],
+          "factor": "t1"
+        },
+        {
+          "projection": "parent2_innovation",
+          "direction": [
+            "1",
+            "0",
+            "0"
+          ],
+          "factor": "t0"
+        }
+      ],
+      "normalizer_triangle_bound": 12909.481417965944,
+      "one_dimensional_bounds": [
+        1.5384615384630769,
+        1.8890787010811512,
+        3.641329085119709,
+        8.807586568969326,
+        25.855591136944675,
+        83.60570270309458,
+        305.983327064434
+      ],
+      "scope": "Nominal latent coordinates iid standardGaussian; exact rational projection identities; floating numerical derivative-envelope bounds. Source prior explicitly acknowledged."
+    }
+  },
+  {
+    "weights": [
+      -1.0,
+      1.0000000000000002
+    ],
+    "angle": 135,
+    "normal_fit_weights": [
+      -0.9938597534162634,
+      1.0031934156096745
+    ],
+    "normal_fit_intercept": -0.010584193307610996,
+    "normal_target_MSE": 0.9948504155205883,
+    "compiler": {
+      "dimension": 3,
+      "target_coordinate": 2,
+      "width": 0.65,
+      "operator": "-t0**3*t1**2*t2**4 + 5000000000000001*t0**3*t1*t2**5/5000000000000000 - 5000000000000000*t0**2*t1**3*t2**4/5000000000000001 + 5000000000000001*t0**2*t1*t2**6/5000000000000000 - 5000000000000000*t0*t1**3*t2**5/5000000000000001 + t0*t1**2*t2**6",
+      "total_order": 9,
+      "terms": [
+        {
+          "coefficient": "-1",
+          "orders": [
+            3,
+            2,
+            4
+          ]
+        },
+        {
+          "coefficient": "5000000000000001/5000000000000000",
+          "orders": [
+            3,
+            1,
+            5
+          ]
+        },
+        {
+          "coefficient": "-5000000000000000/5000000000000001",
+          "orders": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "coefficient": "5000000000000001/5000000000000000",
+          "orders": [
+            2,
+            1,
+            6
+          ]
+        },
+        {
+          "coefficient": "-5000000000000000/5000000000000001",
+          "orders": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "coefficient": "1",
+          "orders": [
+            1,
+            2,
+            6
+          ]
+        }
+      ],
+      "projection_certificates": [
+        {
+          "name": "raw_parent_pair",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "raw_parent1_target",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "raw_parent2_target",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "forecast_mean_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "parent1_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "parent2_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        }
+      ],
+      "added_tangent_factors": [
+        {
+          "projection": "raw_parent1_target",
+          "direction": [
+            "0",
+            "-5000000000000000/5000000000000001",
+            "1"
+          ],
+          "factor": "-5000000000000000*t1/5000000000000001 + t2"
+        },
+        {
+          "projection": "raw_parent2_target",
+          "direction": [
+            "1",
+            "0",
+            "1"
+          ],
+          "factor": "t0 + t2"
+        },
+        {
+          "projection": "forecast_mean_innovation",
+          "direction": [
+            "5000000000000001/5000000000000000",
+            "1",
+            "0"
+          ],
+          "factor": "5000000000000001*t0/5000000000000000 + t1"
+        },
+        {
+          "projection": "parent1_innovation",
+          "direction": [
+            "0",
+            "1",
+            "0"
+          ],
+          "factor": "t1"
+        },
+        {
+          "projection": "parent2_innovation",
+          "direction": [
+            "1",
+            "0",
+            "0"
+          ],
+          "factor": "t0"
+        }
+      ],
+      "normalizer_triangle_bound": 8650.116824040659,
+      "one_dimensional_bounds": [
+        1.5384615384630769,
+        1.8890787010811512,
+        3.641329085119709,
+        8.807586568969326,
+        25.855591136944675,
+        83.60570270309458,
+        305.983327064434
+      ],
+      "scope": "Nominal latent coordinates iid standardGaussian; exact rational projection identities; floating numerical derivative-envelope bounds. Source prior explicitly acknowledged."
+    }
+  },
+  {
+    "weights": [
+      -1.2247448713915892,
+      0.7071067811865475
+    ],
+    "angle": 150,
+    "normal_fit_weights": [
+      -1.2273145763483773,
+      0.7155499898782741
+    ],
+    "normal_fit_intercept": -0.011260598574338232,
+    "normal_target_MSE": 0.9914137995889785,
+    "compiler": {
+      "dimension": 3,
+      "target_coordinate": 2,
+      "width": 0.65,
+      "operator": "-6250000000000000000000000000000*t0**3*t1**2*t2**4/9375000000000002310195803134729 + 4419417382415921875000000000000*t0**3*t1*t2**5/9375000000000002310195803134729 - 1000000000000000000000000000000*t0**2*t1**3*t2**4/866025403784438723582287686287 + 7071067811865475*t0**2*t1*t2**6/12247448713915892 - 400000000000000*t0*t1**3*t2**5/282842712474619 + t0*t1**2*t2**6",
+      "total_order": 9,
+      "terms": [
+        {
+          "coefficient": "-6250000000000000000000000000000/9375000000000002310195803134729",
+          "orders": [
+            3,
+            2,
+            4
+          ]
+        },
+        {
+          "coefficient": "4419417382415921875000000000000/9375000000000002310195803134729",
+          "orders": [
+            3,
+            1,
+            5
+          ]
+        },
+        {
+          "coefficient": "-1000000000000000000000000000000/866025403784438723582287686287",
+          "orders": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "coefficient": "7071067811865475/12247448713915892",
+          "orders": [
+            2,
+            1,
+            6
+          ]
+        },
+        {
+          "coefficient": "-400000000000000/282842712474619",
+          "orders": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "coefficient": "1",
+          "orders": [
+            1,
+            2,
+            6
+          ]
+        }
+      ],
+      "projection_certificates": [
+        {
+          "name": "raw_parent_pair",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "raw_parent1_target",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "raw_parent2_target",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "forecast_mean_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "parent1_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "parent2_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        }
+      ],
+      "added_tangent_factors": [
+        {
+          "projection": "raw_parent1_target",
+          "direction": [
+            "0",
+            "-400000000000000/282842712474619",
+            "1"
+          ],
+          "factor": "-400000000000000*t1/282842712474619 + t2"
+        },
+        {
+          "projection": "raw_parent2_target",
+          "direction": [
+            "2500000000000000/3061862178478973",
+            "0",
+            "1"
+          ],
+          "factor": "2500000000000000*t0/3061862178478973 + t2"
+        },
+        {
+          "projection": "forecast_mean_innovation",
+          "direction": [
+            "7071067811865475/12247448713915892",
+            "1",
+            "0"
+          ],
+          "factor": "7071067811865475*t0/12247448713915892 + t1"
+        },
+        {
+          "projection": "parent1_innovation",
+          "direction": [
+            "0",
+            "1",
+            "0"
+          ],
+          "factor": "t1"
+        },
+        {
+          "projection": "parent2_innovation",
+          "direction": [
+            "1",
+            "0",
+            "0"
+          ],
+          "factor": "t0"
+        }
+      ],
+      "normalizer_triangle_bound": 7453.292571761105,
+      "one_dimensional_bounds": [
+        1.5384615384630769,
+        1.8890787010811512,
+        3.641329085119709,
+        8.807586568969326,
+        25.855591136944675,
+        83.60570270309458,
+        305.983327064434
+      ],
+      "scope": "Nominal latent coordinates iid standardGaussian; exact rational projection identities; floating numerical derivative-envelope bounds. Source prior explicitly acknowledged."
+    }
+  },
+  {
+    "weights": [
+      -1.3660254037844386,
+      0.36602540378443904
+    ],
+    "angle": 165,
+    "normal_fit_weights": [
+      -1.3580221717672731,
+      0.37302127864800755
+    ],
+    "normal_fit_intercept": -0.0007881899208292201,
+    "normal_target_MSE": 1.0025502147081204,
+    "compiler": {
+      "dimension": 3,
+      "target_coordinate": 2,
+      "width": 0.65,
+      "operator": "-25000000000000000000000000000000*t0**3*t1**2*t2**4/46650635094610962975071387929249 + 9150635094610976000000000000000*t0**3*t1*t2**5/46650635094610962975071387929249 - 3906250000000000000000000000000*t0**2*t1**3*t2**4/1953125000000002031461067118449 + 9150635094610976*t0**2*t1*t2**6/34150635094610965 - 781250000000000*t0*t1**3*t2**5/285957346706593 + t0*t1**2*t2**6",
+      "total_order": 9,
+      "terms": [
+        {
+          "coefficient": "-25000000000000000000000000000000/46650635094610962975071387929249",
+          "orders": [
+            3,
+            2,
+            4
+          ]
+        },
+        {
+          "coefficient": "9150635094610976000000000000000/46650635094610962975071387929249",
+          "orders": [
+            3,
+            1,
+            5
+          ]
+        },
+        {
+          "coefficient": "-3906250000000000000000000000000/1953125000000002031461067118449",
+          "orders": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "coefficient": "9150635094610976/34150635094610965",
+          "orders": [
+            2,
+            1,
+            6
+          ]
+        },
+        {
+          "coefficient": "-781250000000000/285957346706593",
+          "orders": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "coefficient": "1",
+          "orders": [
+            1,
+            2,
+            6
+          ]
+        }
+      ],
+      "projection_certificates": [
+        {
+          "name": "raw_parent_pair",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "raw_parent1_target",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "raw_parent2_target",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "forecast_mean_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "parent1_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "parent2_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        }
+      ],
+      "added_tangent_factors": [
+        {
+          "projection": "raw_parent1_target",
+          "direction": [
+            "0",
+            "-781250000000000/285957346706593",
+            "1"
+          ],
+          "factor": "-781250000000000*t1/285957346706593 + t2"
+        },
+        {
+          "projection": "raw_parent2_target",
+          "direction": [
+            "5000000000000000/6830127018922193",
+            "0",
+            "1"
+          ],
+          "factor": "5000000000000000*t0/6830127018922193 + t2"
+        },
+        {
+          "projection": "forecast_mean_innovation",
+          "direction": [
+            "9150635094610976/34150635094610965",
+            "1",
+            "0"
+          ],
+          "factor": "9150635094610976*t0/34150635094610965 + t1"
+        },
+        {
+          "projection": "parent1_innovation",
+          "direction": [
+            "0",
+            "1",
+            "0"
+          ],
+          "factor": "t1"
+        },
+        {
+          "projection": "parent2_innovation",
+          "direction": [
+            "1",
+            "0",
+            "0"
+          ],
+          "factor": "t0"
+        }
+      ],
+      "normalizer_triangle_bound": 8844.863997638022,
+      "one_dimensional_bounds": [
+        1.5384615384630769,
+        1.8890787010811512,
+        3.641329085119709,
+        8.807586568969326,
+        25.855591136944675,
+        83.60570270309458,
+        305.983327064434
+      ],
+      "scope": "Nominal latent coordinates iid standardGaussian; exact rational projection identities; floating numerical derivative-envelope bounds. Source prior explicitly acknowledged."
+    }
+  },
+  {
+    "weights": [
+      -1.2247448713915892,
+      -0.7071067811865477
+    ],
+    "angle": 210,
+    "normal_fit_weights": [
+      -1.2300122283829575,
+      -0.7055685306489595
+    ],
+    "normal_fit_intercept": -0.005076377959040418,
+    "normal_target_MSE": 0.9974754810675188,
+    "compiler": {
+      "dimension": 3,
+      "target_coordinate": 2,
+      "width": 0.65,
+      "operator": "-6250000000000000000000000000000*t0**3*t1**2*t2**4/9375000000000002310195803134729 - 4419417382415923125000000000000*t0**3*t1*t2**5/9375000000000002310195803134729 + 25000000000000000000000000000000*t0**2*t1**3*t2**4/21650635094610974213281549115121 - 7071067811865477*t0**2*t1*t2**6/12247448713915892 + 10000000000000000*t0*t1**3*t2**5/7071067811865477 + t0*t1**2*t2**6",
+      "total_order": 9,
+      "terms": [
+        {
+          "coefficient": "-6250000000000000000000000000000/9375000000000002310195803134729",
+          "orders": [
+            3,
+            2,
+            4
+          ]
+        },
+        {
+          "coefficient": "-4419417382415923125000000000000/9375000000000002310195803134729",
+          "orders": [
+            3,
+            1,
+            5
+          ]
+        },
+        {
+          "coefficient": "25000000000000000000000000000000/21650635094610974213281549115121",
+          "orders": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "coefficient": "-7071067811865477/12247448713915892",
+          "orders": [
+            2,
+            1,
+            6
+          ]
+        },
+        {
+          "coefficient": "10000000000000000/7071067811865477",
+          "orders": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "coefficient": "1",
+          "orders": [
+            1,
+            2,
+            6
+          ]
+        }
+      ],
+      "projection_certificates": [
+        {
+          "name": "raw_parent_pair",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "raw_parent1_target",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "raw_parent2_target",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "forecast_mean_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "parent1_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "parent2_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        }
+      ],
+      "added_tangent_factors": [
+        {
+          "projection": "raw_parent1_target",
+          "direction": [
+            "0",
+            "10000000000000000/7071067811865477",
+            "1"
+          ],
+          "factor": "10000000000000000*t1/7071067811865477 + t2"
+        },
+        {
+          "projection": "raw_parent2_target",
+          "direction": [
+            "2500000000000000/3061862178478973",
+            "0",
+            "1"
+          ],
+          "factor": "2500000000000000*t0/3061862178478973 + t2"
+        },
+        {
+          "projection": "forecast_mean_innovation",
+          "direction": [
+            "-7071067811865477/12247448713915892",
+            "1",
+            "0"
+          ],
+          "factor": "-7071067811865477*t0/12247448713915892 + t1"
+        },
+        {
+          "projection": "parent1_innovation",
+          "direction": [
+            "0",
+            "1",
+            "0"
+          ],
+          "factor": "t1"
+        },
+        {
+          "projection": "parent2_innovation",
+          "direction": [
+            "1",
+            "0",
+            "0"
+          ],
+          "factor": "t0"
+        }
+      ],
+      "normalizer_triangle_bound": 7453.292571761104,
+      "one_dimensional_bounds": [
+        1.5384615384630769,
+        1.8890787010811512,
+        3.641329085119709,
+        8.807586568969326,
+        25.855591136944675,
+        83.60570270309458,
+        305.983327064434
+      ],
+      "scope": "Nominal latent coordinates iid standardGaussian; exact rational projection identities; floating numerical derivative-envelope bounds. Source prior explicitly acknowledged."
+    }
+  },
+  {
+    "weights": [
+      0.7071067811865477,
+      -1.2247448713915892
+    ],
+    "angle": 300,
+    "normal_fit_weights": [
+      0.6952934045411185,
+      -1.2235513341439856
+    ],
+    "normal_fit_intercept": 0.009131259314569519,
+    "normal_target_MSE": 1.0078283400566987,
+    "compiler": {
+      "dimension": 3,
+      "target_coordinate": 2,
+      "width": 0.65,
+      "operator": "-100000000000000000000000000000000*t0**3*t1**2*t2**4/50000000000000024833470744437529 - 122474487139158920000000000000000*t0**3*t1*t2**5/50000000000000024833470744437529 - 25000000000000000000000000000000*t0**2*t1**3*t2**4/21650635094610974213281549115121 + 12247448713915892*t0**2*t1*t2**6/7071067811865477 + 2500000000000000*t0*t1**3*t2**5/3061862178478973 + t0*t1**2*t2**6",
+      "total_order": 9,
+      "terms": [
+        {
+          "coefficient": "-100000000000000000000000000000000/50000000000000024833470744437529",
+          "orders": [
+            3,
+            2,
+            4
+          ]
+        },
+        {
+          "coefficient": "-122474487139158920000000000000000/50000000000000024833470744437529",
+          "orders": [
+            3,
+            1,
+            5
+          ]
+        },
+        {
+          "coefficient": "-25000000000000000000000000000000/21650635094610974213281549115121",
+          "orders": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "coefficient": "12247448713915892/7071067811865477",
+          "orders": [
+            2,
+            1,
+            6
+          ]
+        },
+        {
+          "coefficient": "2500000000000000/3061862178478973",
+          "orders": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "coefficient": "1",
+          "orders": [
+            1,
+            2,
+            6
+          ]
+        }
+      ],
+      "projection_certificates": [
+        {
+          "name": "raw_parent_pair",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "raw_parent1_target",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "raw_parent2_target",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "forecast_mean_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "parent1_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        },
+        {
+          "name": "parent2_innovation",
+          "restricted_fourier_polynomial": "0",
+          "exact": true
+        }
+      ],
+      "added_tangent_factors": [
+        {
+          "projection": "raw_parent1_target",
+          "direction": [
+            "0",
+            "2500000000000000/3061862178478973",
+            "1"
+          ],
+          "factor": "2500000000000000*t1/3061862178478973 + t2"
+        },
+        {
+          "projection": "raw_parent2_target",
+          "direction": [
+            "-10000000000000000/7071067811865477",
+            "0",
+            "1"
+          ],
+          "factor": "-10000000000000000*t0/7071067811865477 + t2"
+        },
+        {
+          "projection": "forecast_mean_innovation",
+          "direction": [
+            "12247448713915892/7071067811865477",
+            "1",
+            "0"
+          ],
+          "factor": "12247448713915892*t0/7071067811865477 + t1"
+        },
+        {
+          "projection": "parent1_innovation",
+          "direction": [
+            "0",
+            "1",
+            "0"
+          ],
+          "factor": "t1"
+        },
+        {
+          "projection": "parent2_innovation",
+          "direction": [
+            "1",
+            "0",
+            "0"
+          ],
+          "factor": "t0"
+        }
+      ],
+      "normalizer_triangle_bound": 12909.481417965933,
+      "one_dimensional_bounds": [
+        1.5384615384630769,
+        1.8890787010811512,
+        3.641329085119709,
+        8.807586568969326,
+        25.855591136944675,
+        83.60570270309458,
+        305.983327064434
+      ],
+      "scope": "Nominal latent coordinates iid standardGaussian; exact rational projection identities; floating numerical derivative-envelope bounds. Source prior explicitly acknowledged."
+    }
+  }
+]

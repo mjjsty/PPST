@@ -1,0 +1,7 @@
+length,method,auroc
+512,issued_forecast_innovation,0.5487060546875
+512,forecast_orthogonal_innovation,0.53314208984375
+2048,issued_forecast_innovation,0.49383544921875
+2048,forecast_orthogonal_innovation,0.71331787109375
+8192,issued_forecast_innovation,0.53271484375
+8192,forecast_orthogonal_innovation,0.9405517578125

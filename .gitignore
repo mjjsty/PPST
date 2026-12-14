@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.nb[ci]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+.DS_Store
+/replay/
+/rescore/
+/small/
+/local_models/
+/ServerMachineDataset/
+*.pt
+*.pth
